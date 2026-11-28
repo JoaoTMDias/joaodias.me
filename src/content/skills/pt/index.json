@@ -1,4 +1,6 @@
 {
+	"locale": "pt",
+	"translationKey": "skills",
 	"entries": [
 		{
 			"skill": "A.D.A.",
@@ -77,8 +79,14 @@
 		{
 			"skill": "Webpack",
 			"url": "https://webpack.js.org/"
+		},
+		{
+			"skill": "Angular",
+			"url": "https://angular.dev/"
+		},
+		{
+			"skill": "RxJs",
+			"url": "https://rxjs.dev/"
 		}
-	],
-	"locale": "pt",
-	"translationKey": "skills"
+	]
 }

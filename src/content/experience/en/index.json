@@ -1,5 +1,14 @@
 {
+	"locale": "en",
+	"translationKey": "experience",
 	"entries": [
+		{
+			"title": "Intermedia",
+			"description": "Senior Frontend Engineer",
+			"location": "Remote",
+			"startDate": "November 2026",
+			"isCurrent": true
+		},
 		{
 			"title": "Revolut",
 			"description": "Frontend Engineer",
@@ -64,7 +73,5 @@
 			"endDate": "2012",
 			"isCurrent": false
 		}
-	],
-	"locale": "en",
-	"translationKey": "experience"
+	]
 }

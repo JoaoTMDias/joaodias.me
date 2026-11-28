@@ -1,6 +1,13 @@
 import { createSign } from "node:crypto";
 import { mkdir, readFile, rename, stat, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
+import { loadEnvFile } from "node:process";
+
+try {
+  loadEnvFile(new URL("../.env", import.meta.url));
+} catch (error) {
+  if (error.code !== "ENOENT") throw error;
+}
 
 const config = JSON.parse(await readFile(new URL("../config/resumes.json", import.meta.url), "utf8"));
 const encodedCredentials = process.env.GOOGLE_SERVICE_ACCOUNT_JSON_BASE64;

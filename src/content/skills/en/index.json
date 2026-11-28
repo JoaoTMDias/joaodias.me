@@ -77,6 +77,14 @@
 		{
 			"skill": "Webpack",
 			"url": "https://webpack.js.org/"
+		},
+		{
+			"skill": "Angular",
+			"url": "https://angular.dev/"
+		},
+		{
+			"skill": "RxJs",
+			"url": "https://rxjs.dev/"
 		}
 	],
 	"locale": "en",

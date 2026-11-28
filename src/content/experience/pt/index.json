@@ -1,6 +1,13 @@
 {
 	"entries": [
 		{
+			"title": "Intermedia",
+			"description": "Senior Frontend Engineer",
+			"location": "Remoto",
+			"startDate": "Novembro 2026",
+			"isCurrent": true
+		},
+		{
 			"title": "Revolut",
 			"description": "Engenheiro Frontend",
 			"location": "Remoto",
