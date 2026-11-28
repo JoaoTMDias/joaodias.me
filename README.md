@@ -54,35 +54,35 @@ the Tina variables described below and use `pnpm dev`.
 
 Copy `.env.example` to `.env` and provide only the values needed for the feature you are using.
 
-| Variable | Purpose |
-| --- | --- |
-| `PUBLIC_LAST_FM_API_KEY` | Browser-visible Last.fm API key used by the listening widget |
-| `PUBLIC_TINA_CLIENT_ID` | Public TinaCMS project client ID |
-| `TINA_TOKEN` | Private TinaCMS content token; required for Tina-enabled builds |
-| `GITHUB_BRANCH` | Optional branch override used by TinaCMS; defaults to `main` |
+| Variable                 | Purpose                                                         |
+| ------------------------ | --------------------------------------------------------------- |
+| `PUBLIC_LAST_FM_API_KEY` | Browser-visible Last.fm API key used by the listening widget    |
+| `PUBLIC_TINA_CLIENT_ID`  | Public TinaCMS project client ID                                |
+| `TINA_TOKEN`             | Private TinaCMS content token; required for Tina-enabled builds |
+| `GITHUB_BRANCH`          | Optional branch override used by TinaCMS; defaults to `main`    |
 
 Never commit `.env` or real credentials. Values prefixed with `PUBLIC_` are included in client-side
 code and must not be treated as secrets.
 
 ## Commands
 
-| Command | Description |
-| --- | --- |
-| `pnpm dev` | Start TinaCMS and the Astro development server |
-| `pnpm start` | Generate local metadata and start Astro without TinaCMS |
-| `pnpm build` | Generate metadata and build the static production site |
-| `pnpm build:ci` | Build TinaCMS and then run the production build |
-| `pnpm preview` | Preview the production build locally |
-| `pnpm test` | Run unit tests followed by headless browser tests |
-| `pnpm test:unit` | Run Vitest unit/component tests |
-| `pnpm test:headless` | Run Playwright end-to-end tests headlessly |
-| `pnpm test:ui` | Open Playwright's interactive test UI |
-| `pnpm lint` | Check source files with Biome without changing them |
-| `pnpm lint:fix` | Lint and automatically fix supported source issues |
-| `pnpm format:check` | Check source formatting without changing files |
-| `pnpm format` | Format source files with Biome |
-| `pnpm typecheck` | Type-check TypeScript without emitting files |
-| `pnpm get-latest-shows` | Refresh generated radio-show content |
+| Command                 | Description                                             |
+| ----------------------- | ------------------------------------------------------- |
+| `pnpm dev`              | Start TinaCMS and the Astro development server          |
+| `pnpm start`            | Generate local metadata and start Astro without TinaCMS |
+| `pnpm build`            | Generate metadata and build the static production site  |
+| `pnpm build:ci`         | Build TinaCMS and then run the production build         |
+| `pnpm preview`          | Preview the production build locally                    |
+| `pnpm test`             | Run unit tests followed by headless browser tests       |
+| `pnpm test:unit`        | Run Vitest unit/component tests                         |
+| `pnpm test:headless`    | Run Playwright end-to-end tests headlessly              |
+| `pnpm test:ui`          | Open Playwright's interactive test UI                   |
+| `pnpm lint`             | Check source files with Biome without changing them     |
+| `pnpm lint:fix`         | Lint and automatically fix supported source issues      |
+| `pnpm format:check`     | Check source formatting without changing files          |
+| `pnpm format`           | Format source files with Biome                          |
+| `pnpm typecheck`        | Type-check TypeScript without emitting files            |
+| `pnpm get-latest-shows` | Refresh generated radio-show content                    |
 
 Install Playwright's Chromium browser before running browser tests for the first time:
 
@@ -93,8 +93,9 @@ pnpm exec playwright install chromium
 ## Content and deployment
 
 Site content is stored in the Git repository and modelled in `src/content.config.ts` and the Tina
-collections. `pnpm build` generates build information and `public/llms.txt`; those generated files
-are intentionally ignored. The deployment platform should publish `dist` after a successful build.
+collections. Biome formatting excludes Markdown content because it can corrupt YAML frontmatter.
+`pnpm build` generates build information and `public/llms.txt`; those generated files are
+intentionally ignored. The deployment platform should publish `dist` after a successful build.
 
 GitHub Actions checks linting, formatting, types, unit tests, browser tests, and accessibility on
 pushes and pull requests. A scheduled workflow refreshes radio-show content and commits changes

@@ -1,4 +1,5 @@
 ---
+
 locale: pt
 translationKey: its-a-trap
 title: "É uma armadilha!"

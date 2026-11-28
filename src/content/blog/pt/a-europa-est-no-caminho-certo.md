@@ -33,15 +33,15 @@ Esse princípio está a ser posto em causa.
 
 Não digo isto por ter uma visão romantizada dos Estados Unidos. Não tenho, sobretudo depois da última década. A história americana dos direitos civis está cheia de contradições, exclusão e violência, e muitos desses problemas continuam por resolver.
 
-Mas há conquistas americanas na área dos direitos das pessoas com deficiência que influenciaram muito mais do que os próprios Estados Unidos. A ADA foi uma delas. Outra foi a decisão do Supremo Tribunal no caso *Olmstead v. L.C.*, em 1999.
+Mas há conquistas americanas na área dos direitos das pessoas com deficiência que influenciaram muito mais do que os próprios Estados Unidos. A ADA foi uma delas. Outra foi a decisão do Supremo Tribunal no caso _Olmstead v. L.C._, em 1999.
 
 ![Pessoa cega com bengala branca à saída de um edifício, num espaço exterior urbano.](/artigo-europa-\(1\).webp "A vida independente começa por poder entrar, sair e circular pela comunidade com autonomia. Fonte: Unsplash")
 
 ## O direito a fazer parte da comunidade
 
-A ideia por trás de *Olmstead* é simples: uma pessoa com deficiência não deve ser obrigada a viver numa instituição só porque os apoios de que necessita não existem na sua comunidade.
+A ideia por trás de _Olmstead_ é simples: uma pessoa com deficiência não deve ser obrigada a viver numa instituição só porque os apoios de que necessita não existem na sua comunidade.
 
-Durante décadas, a interpretação do [Título II da ADA e da decisão](https://www.ada.gov/resources/olmstead-mandate-statement/) *[Olmstead](https://www.ada.gov/resources/olmstead-mandate-statement/)* seguida pelo Departamento de Justiça dos EUA foi essa. Os serviços públicos devem ser prestados no contexto mais integrado possível. O Supremo Tribunal considerou que a segregação injustificada constitui uma forma de discriminação.
+Durante décadas, a interpretação do [Título II da ADA e da decisão](https://www.ada.gov/resources/olmstead-mandate-statement/) _[Olmstead](https://www.ada.gov/resources/olmstead-mandate-statement/)_ seguida pelo Departamento de Justiça dos EUA foi essa. Os serviços públicos devem ser prestados no contexto mais integrado possível. O Supremo Tribunal considerou que a segregação injustificada constitui uma forma de discriminação.
 
 Na prática, estamos a falar da diferença entre dizer:
 
@@ -57,9 +57,9 @@ A segunda frase fala de escolher onde viver e com quem, estudar, trabalhar, sair
 
 ![Pessoa em cadeira de rodas conversa com outra pessoa num espaço social, rodeada por várias pessoas.](/artigo-europa-\(3\).webp "Viver na comunidade também é isto: participar na vida social, encontrar pessoas e ocupar os mesmos espaços que toda a gente. Fonte: Unsplash")
 
-Em junho de 2026, o Office of Legal Counsel do Departamento de Justiça dos EUA [publicou um memorando](https://www.justice.gov/olc/opinion/application-rehabilitation-act-and-americans-disabilities-act-state) que contesta esta interpretação. Segundo essa nova leitura jurídica, nem a *Rehabilitation Act* nem a ADA impõem aos estados uma obrigação vinculativa de integração.
+Em junho de 2026, o Office of Legal Counsel do Departamento de Justiça dos EUA [publicou um memorando](https://www.justice.gov/olc/opinion/application-rehabilitation-act-and-americans-disabilities-act-state) que contesta esta interpretação. Segundo essa nova leitura jurídica, nem a _Rehabilitation Act_ nem a ADA impõem aos estados uma obrigação vinculativa de integração.
 
-O memorando não revoga a lei nem apaga *Olmstead*. Mas muda a posição do Governo federal sobre aquilo que essas obrigações significam.
+O memorando não revoga a lei nem apaga _Olmstead_. Mas muda a posição do Governo federal sobre aquilo que essas obrigações significam.
 
 Isso tem consequências.
 

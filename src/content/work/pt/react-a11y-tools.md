@@ -1,4 +1,5 @@
 ---
+
 locale: pt
 translationKey: react-a11y-tools
 title: "@jtmdias/react-a11y-tools"

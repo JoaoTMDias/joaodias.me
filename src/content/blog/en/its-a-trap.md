@@ -1,4 +1,5 @@
 ---
+
 locale: en
 translationKey: its-a-trap
 title: It's a trap!

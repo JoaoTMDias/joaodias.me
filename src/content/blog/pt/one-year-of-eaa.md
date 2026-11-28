@@ -1,4 +1,5 @@
 ---
+
 locale: pt
 translationKey: one-year-of-eaa
 title: Um ano de aplicação do Ato Europeu da Acessibilidade

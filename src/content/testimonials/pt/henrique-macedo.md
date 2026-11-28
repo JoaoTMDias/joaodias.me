@@ -1,4 +1,5 @@
 ---
+
 locale: pt
 translationKey: henrique-macedo
 name: "Henrique Macedo"

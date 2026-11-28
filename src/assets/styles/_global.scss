@@ -1,60 +1,60 @@
 *,
 *::before,
 *::after {
-  box-sizing: border-box;
+	box-sizing: border-box;
 }
 
 * {
-  margin: 0;
+	margin: 0;
 }
 
 @media (--with-motion) {
-  html {
-    interpolate-size: allow-keywords;
-    scroll-behavior: smooth;
-  }
+	html {
+		interpolate-size: allow-keywords;
+		scroll-behavior: smooth;
+	}
 }
 
 html {
-    color-scheme: light dark;
+	color-scheme: light dark;
 }
 
 body {
-  font-family: var(--text-font-family);
-  font-size: var(--font-size-base);
-  padding-block: 0;
-  padding-inline: 0;
-  width: 100%;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: stretch;
-  background-color: var(--background-color);
-  background-position: 0 0;
-  color: var(--text-color);
-  -webkit-font-smoothing: antialiased;
+	font-family: var(--text-font-family);
+	font-size: var(--font-size-base);
+	padding-block: 0;
+	padding-inline: 0;
+	width: 100%;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: stretch;
+	background-color: var(--background-color);
+	background-position: 0 0;
+	color: var(--text-color);
+	-webkit-font-smoothing: antialiased;
 
-  @media (prefers-contrast: no-preference) {
-    html[data-theme="dark"] & {
-      background-image: radial-gradient(circle, var(--color-N100) 1px, transparent 1px);
-      background-size: var(--space-lg) var(--space-lg);
-      background-repeat: repeat;
-      background-position: 0 0;
-    }
+	@media (prefers-contrast: no-preference) {
+		html[data-theme="dark"] & {
+			background-image: radial-gradient(circle, var(--color-N100) 1px, transparent 1px);
+			background-size: var(--space-lg) var(--space-lg);
+			background-repeat: repeat;
+			background-position: 0 0;
+		}
 
-    html[data-theme="light"] & {
-      background-image: url(/white-texture.png);
-    }
-  }
+		html[data-theme="light"] & {
+			background-image: url(/white-texture.png);
+		}
+	}
 
-  @media (forced-colors: active) {
-    html &,
-    html[data-theme="dark"] &,
-    html[data-theme="light"] & {
-      background-image: none;
-    }
-  }
+	@media (forced-colors: active) {
+		html &,
+		html[data-theme="dark"] &,
+		html[data-theme="light"] & {
+			background-image: none;
+		}
+	}
 }
 
 img,
@@ -62,15 +62,15 @@ picture,
 video,
 canvas,
 svg {
-  display: block;
-  max-width: 100%;
+	display: block;
+	max-width: 100%;
 }
 
 input,
 button,
 textarea,
 select {
-  font: inherit;
+	font: inherit;
 }
 
 p,
@@ -80,11 +80,11 @@ h3,
 h4,
 h5,
 h6 {
-  overflow-wrap: break-word;
+	overflow-wrap: break-word;
 }
 
 a {
-  color: var(--link-color);
+	color: var(--link-color);
 }
 
 h1,
@@ -95,7 +95,7 @@ h5,
 h6,
 a,
 button {
-  font-family: var(--heading-font-family);
+	font-family: var(--heading-font-family);
 }
 
 h1,
@@ -104,33 +104,33 @@ h3,
 h4,
 h5,
 h6 {
-  font-style: normal;
-  line-height: 1.2;
-  color: var(--heading-color);
+	font-style: normal;
+	line-height: 1.2;
+	color: var(--heading-color);
 }
 
 h1,
 .as-h1,
 h2,
 .as-h2 {
-  font-weight: 700;
-  font-variation-settings: "wght" 700;
-  margin-bottom: 1.5rem;
+	font-weight: 700;
+	font-variation-settings: "wght" 700;
+	margin-bottom: 1.5rem;
 
-  @media (--large-viewport) {
-    margin-bottom: 2rem;
-  }
+	@media (--large-viewport) {
+		margin-bottom: 2rem;
+	}
 }
 
 h3,
 .as-h3 {
-  font-weight: 700;
-  font-variation-settings: "wght" 700;
-  margin-bottom: 1rem;
+	font-weight: 700;
+	font-variation-settings: "wght" 700;
+	margin-bottom: 1rem;
 
-  @media (--medium-viewport) {
-    margin-bottom: 1.5rem;
-  }
+	@media (--medium-viewport) {
+		margin-bottom: 1.5rem;
+	}
 }
 
 h4,
@@ -139,82 +139,82 @@ h5,
 .as-h5,
 h6,
 .as-h6 {
-  font-weight: 500;
-  font-variation-settings: "wght" 500;
+	font-weight: 500;
+	font-variation-settings: "wght" 500;
 }
 
 h1,
 .as-h1 {
-  font-size: var(--font-size-xxxl);
+	font-size: var(--font-size-xxxl);
 }
 
 h2,
 .as-h2 {
-  font-size: var(--font-size-xxl);
+	font-size: var(--font-size-xxl);
 }
 
 h3,
 .as-h3 {
-  font-size: var(--font-size-xl);
+	font-size: var(--font-size-xl);
 }
 
 h4,
 .as-h4 {
-  font-size: var(--font-size-lg);
+	font-size: var(--font-size-lg);
 }
 
 h5,
 .as-h5 {
-  font-size: var(--font-size-md);
+	font-size: var(--font-size-md);
 }
 
 h6,
 .as-h6 {
-  font-size: var(--font-size-sm);
+	font-size: var(--font-size-sm);
 }
 
 p,
 .as-p,
 a,
 button {
-  font-size: var(--font-size-base);
+	font-size: var(--font-size-base);
 }
 
 p {
-  font-family: var(--text-font-family);
-  margin-bottom: 1rem;
-  text-wrap: pretty;
+	font-family: var(--text-font-family);
+	margin-bottom: 1rem;
+	text-wrap: pretty;
 }
 
 .sr-only {
-  border: 0 !important;
-  clip: rect(1px, 1px, 1px, 1px) !important;
-  -webkit-clip-path: inset(50%) !important;
-  clip-path: inset(50%) !important;
-  height: 1px !important;
-  margin: -1px !important;
-  overflow: hidden !important;
-  padding: 0 !important;
-  position: absolute !important;
-  width: 1px !important;
-  white-space: nowrap !important;
+	border: 0 !important;
+	clip: rect(1px, 1px, 1px, 1px) !important;
+	-webkit-clip-path: inset(50%) !important;
+	clip-path: inset(50%) !important;
+	height: 1px !important;
+	margin: -1px !important;
+	overflow: hidden !important;
+	padding: 0 !important;
+	position: absolute !important;
+	width: 1px !important;
+	white-space: nowrap !important;
 }
 
 .sr-only-focusable:focus-visible,
 .sr-only-focusable:active {
-  clip: auto !important;
-  -webkit-clip-path: none !important;
-  clip-path: none !important;
-  height: auto !important;
-  margin: auto !important;
-  overflow: visible !important;
-  width: auto !important;
-  white-space: normal !important;
+	clip: auto !important;
+	-webkit-clip-path: none !important;
+	clip-path: none !important;
+	height: auto !important;
+	margin: auto !important;
+	overflow: visible !important;
+	width: auto !important;
+	white-space: normal !important;
 }
 
 *:focus-visible {
-  outline-offset: 2px;
-  outline-color: var(--text-color);
-  outline-width: 2px;
-  outline-style: dashed;
+	outline-offset: 2px;
+	outline-color: var(--text-color);
+	outline-width: 2px;
+	outline-style: dashed;
 }

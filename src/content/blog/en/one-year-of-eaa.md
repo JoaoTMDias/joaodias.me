@@ -1,4 +1,5 @@
 ---
+
 locale: en
 translationKey: one-year-of-eaa
 title: One year into the European Accessibility Act

@@ -8,8 +8,8 @@ summary: >-
   A Rafaela Alves trouxe os discos do pai ao Roque de Pai de 25 de outubro. Entre “Hotel California” e “Comfortably Numb”, ouviram-se Dire Straits, KISS, The Doors, Led Zeppelin e Black Sabbath. Rui Veloso, ao vivo, e os GNR juntaram o rock português a esta seleção em família.
 published: 2026-10-25T15:00:50
 coverURL: https://bucket.ruc.pt/wp-content/uploads/2026/10/30065420/roque-de-pai-25-out-cover.jpg
-coverWidth: 
-coverHeight: 
+coverWidth:
+coverHeight:
 coverAlt: Pink Floyd em 1979
 coverColors: ["#202020","#e0e0e0","#000000"]
 ---

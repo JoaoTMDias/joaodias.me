@@ -8,8 +8,8 @@ summary: >-
   Neste episódio, exploramos a vertente mais rockeira e direta do metal extremo! O “Black n’ Roll” domina a antena com uma seleção que une a herança dos Motörhead à escuridão do Black Metal moderno!
 published: 2026-02-16T01:00:41
 coverURL: https://bucket.ruc.pt/wp-content/uploads/2026/02/15183927/mel-e-tal-16-de-fevereiro-post2.jpg
-coverWidth: 
-coverHeight: 
+coverWidth:
+coverHeight:
 coverAlt: ''
 coverColors:
   - "#000000"

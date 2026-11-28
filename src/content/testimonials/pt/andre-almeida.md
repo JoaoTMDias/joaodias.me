@@ -1,4 +1,5 @@
 ---
+
 locale: pt
 translationKey: andre-almeida
 name: "André Almeida"

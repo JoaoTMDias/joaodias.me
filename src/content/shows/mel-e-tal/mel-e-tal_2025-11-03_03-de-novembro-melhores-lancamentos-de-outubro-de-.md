@@ -8,8 +8,8 @@ summary: >-
   Os melhores lançamentos do mês de outubro de 2025
 published: 2025-11-03T01:00:48
 coverURL: https://bucket.ruc.pt/wp-content/uploads/2025/11/14101608/post.jpg
-coverWidth: 
-coverHeight: 
+coverWidth:
+coverHeight:
 coverAlt: Uma abelha, numa loja de discos
 coverColors:
   - "#000000"

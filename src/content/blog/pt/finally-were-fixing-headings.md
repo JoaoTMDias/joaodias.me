@@ -22,7 +22,7 @@ readingTime: 5
 
 Sejamos honestos: quem já manteve um design system ou construiu uma biblioteca de componentes com alguma dimensão conhece este pequeno problema do desenvolvimento na web.
 
-Criamos um `<Card>` ou um `<Modal>` bonito, modular e flexível. Tudo parece estar no sítio. Depois chega a auditoria de acessibilidade e alguém pergunta: *"Então, mas afinal, que nível de cabeçalho é que este título usa?"*
+Criamos um `<Card>` ou um `<Modal>` bonito, modular e flexível. Tudo parece estar no sítio. Depois chega a auditoria de acessibilidade e alguém pergunta: _"Então, mas afinal, que nível de cabeçalho é que este título usa?"_
 
 E instala-se aquele breve silêncio existencial.
 
@@ -53,12 +53,12 @@ Durante mais de uma década, o HTML5 Document Outline Algorithm pareceu oferecer
 
 Na prática, nunca aconteceu. Os browsers não implementaram este modelo de forma interoperável e útil para as tecnologias de apoio. Assim como assim, continuámos presos aos elementos estáticos `<h1>` até `<h6>` enquanto as aplicações e sites se tornavam cada vez mais dinâmicos e mais difíceis de representar numa hierarquia fixa.
 
-Este contexto é importante porque a nova solução **não é** o regresso do [*Document Outline Algorithm*](https://www.tempertemper.net/blog/the-final-nail-in-the-html5-document-outline-coffin) com outro nome.
+Este contexto é importante porque a nova solução **não é** o regresso do [_Document Outline Algorithm_](https://www.tempertemper.net/blog/the-final-nail-in-the-html5-document-outline-coffin) com outro nome.
 
 ## Uma solução explícita no HTML
 
 Num artigo escrito pelo Manuel Matuzović,
-[*Context-aware headings in HTML*](https://www.matuzo.at/blog/2026/content-aware-headings), podemos encontrar uma excelente introdução a `headingoffset` e `headingreset`. E os dois novos atributos já fazem parte da [HTML Living Standard](https://html.spec.whatwg.org/dev/sections.html#heading-levels-and-offsets).
+[_Context-aware headings in HTML_](https://www.matuzo.at/blog/2026/content-aware-headings), podemos encontrar uma excelente introdução a `headingoffset` e `headingreset`. E os dois novos atributos já fazem parte da [HTML Living Standard](https://html.spec.whatwg.org/dev/sections.html#heading-levels-and-offsets).
 
 O atributo `headingoffset` permite aumentar o nível calculado de todos os cabeçalhos dentro de um elemento que funcione como _container_:
 
@@ -92,7 +92,7 @@ Já o atributo _boolean_ `headingreset` permite interromper esse cálculo. Os va
 
 Os limites estão bem definidos. O valor de `headingoffset` tem de ser um número inteiro entre 0 e 8, e o nível final nunca pode ser superior a 9. Ainda assim, eu acho que ultrapassar os seis níveis representados por `<h1>` até `<h6>` exige cuidado e testes com os browsers e tecnologias usadas pelo público real que consome o produto X.
 
-Se formos ler a explicação do Adrian Roselli no artigo [*headingoffset is Not the Document Outline Algorithm*](https://adrianroselli.com/2026/06/headingoffset-is-not-the-document-outline-algorithm.html), percebemos que o browser não passa a compreender automaticamente o nosso conteúdo. Continua a ser responsabilidade nossa decidir onde faz sentido aplicar um offset ou não.
+Se formos ler a explicação do Adrian Roselli no artigo [_headingoffset is Not the Document Outline Algorithm_](https://adrianroselli.com/2026/06/headingoffset-is-not-the-document-outline-algorithm.html), percebemos que o browser não passa a compreender automaticamente o nosso conteúdo. Continua a ser responsabilidade nossa decidir onde faz sentido aplicar um offset ou não.
 
 O browser faz uma conta previsível, mas não toma uma decisão editorial por nós (acho que não queremos isso, honestamente). É exatamente esta diferença que torna a proposta útil: temos controlo explícito, sem depender de um algoritmo que tenta adivinhar a intenção do autor.
 
@@ -116,26 +116,26 @@ Ao invés vez de obrigar cada componente a receber uma prop como `level={4}`, a 
 import { Heading, Level } from "@jtmdias/react-a11y-tools";
 
 function App() {
-  return (
-    <main>
-      {/* Renderiza um <h1> */}
-      <Heading>Visão geral do dashboard</Heading>
+	return (
+		<main>
+			{/* Renderiza um <h1> */}
+			<Heading>Visão geral do dashboard</Heading>
 
-      <Level>
-        <section>
-          {/* Renderiza um <h2> */}
-          <Heading>Resumo das estatísticas</Heading>
+			<Level>
+				<section>
+					{/* Renderiza um <h2> */}
+					<Heading>Resumo das estatísticas</Heading>
 
-          <Level>
-            <article>
-              {/* Renderiza um <h3> */}
-              <Heading>Utilizadores ativos por mês</Heading>
-            </article>
-          </Level>
-        </section>
-      </Level>
-    </main>
-  );
+					<Level>
+						<article>
+							{/* Renderiza um <h3> */}
+							<Heading>Utilizadores ativos por mês</Heading>
+						</article>
+					</Level>
+				</section>
+			</Level>
+		</main>
+	);
 }
 ```
 
@@ -145,16 +145,16 @@ Num design system, a responsabilidade passa para o componente que envolve o cont
 
 ```tsx
 function Card({ title, children }) {
-  return (
-    <article>
-      <Heading>{title}</Heading>
-      {children}
-    </article>
-  );
+	return (
+		<article>
+			<Heading>{title}</Heading>
+			{children}
+		</article>
+	);
 }
 
 function CardGrid({ children }) {
-  return <Level>{children}</Level>;
+	return <Level>{children}</Level>;
 }
 ```
 

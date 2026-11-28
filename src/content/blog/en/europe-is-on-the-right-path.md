@@ -33,15 +33,15 @@ That principle is being challenged.
 
 I am not saying this because I have a romanticised view of the United States. I do not, particularly after the past decade. The American history of civil rights is full of contradictions, exclusion and violence, and many of those problems remain unresolved.
 
-But there are American achievements in disability rights that have influenced far more than the United States itself. The ADA was one of them. Another was the Supreme Court's 1999 decision in *Olmstead v. L.C.*
+But there are American achievements in disability rights that have influenced far more than the United States itself. The ADA was one of them. Another was the Supreme Court's 1999 decision in _Olmstead v. L.C._
 
 ![Blind person with a white cane leaving a building in an outdoor urban space.](/artigo-europa-\(1\).webp "Independent living starts with being able to enter, leave and move around your community independently. Source: Unsplash")
 
 ## The right to be part of the community
 
-The idea behind *Olmstead* is simple: a person with a disability should not be forced to live in an institution simply because the support they need is not available in their community.
+The idea behind _Olmstead_ is simple: a person with a disability should not be forced to live in an institution simply because the support they need is not available in their community.
 
-For decades, that was the interpretation of [Title II of the ADA and the](https://www.ada.gov/resources/olmstead-mandate-statement/) *[Olmstead](https://www.ada.gov/resources/olmstead-mandate-statement/)* decision followed by the US Department of Justice. Public services should be provided in the most integrated setting possible. The Supreme Court held that unjustified segregation constitutes a form of discrimination.
+For decades, that was the interpretation of [Title II of the ADA and the](https://www.ada.gov/resources/olmstead-mandate-statement/) _[Olmstead](https://www.ada.gov/resources/olmstead-mandate-statement/)_ decision followed by the US Department of Justice. Public services should be provided in the most integrated setting possible. The Supreme Court held that unjustified segregation constitutes a form of discrimination.
 
 In practice, we are talking about the difference between saying:
 
@@ -57,9 +57,9 @@ The second sentence is about choosing where to live and with whom, studying, wor
 
 ![Wheelchair user talking to another person in a social setting, surrounded by several other people.](/artigo-europa-\(3\).webp "Living in the community also means this: taking part in social life, meeting people and sharing the same spaces as everyone else. Source: Unsplash")
 
-In June 2026, the Office of Legal Counsel at the US Department of Justice [published a memorandum](https://www.justice.gov/olc/opinion/application-rehabilitation-act-and-americans-disabilities-act-state) challenging this interpretation. Under this new legal reading, neither the *Rehabilitation Act* nor the ADA imposes a binding obligation on states to provide integration.
+In June 2026, the Office of Legal Counsel at the US Department of Justice [published a memorandum](https://www.justice.gov/olc/opinion/application-rehabilitation-act-and-americans-disabilities-act-state) challenging this interpretation. Under this new legal reading, neither the _Rehabilitation Act_ nor the ADA imposes a binding obligation on states to provide integration.
 
-The memorandum does not repeal the law or erase *Olmstead*. But it changes the federal government's position on what those obligations mean.
+The memorandum does not repeal the law or erase _Olmstead_. But it changes the federal government's position on what those obligations mean.
 
 That has consequences.
 

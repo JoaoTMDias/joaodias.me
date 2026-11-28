@@ -8,8 +8,8 @@ summary: >-
   Mel & Tal com a primeira entrevista de sempre dos Flood In Belief
 published: 2026-04-13T01:00:52
 coverURL: https://bucket.ruc.pt/wp-content/uploads/2026/04/13211911/flood_in_belief.jpg
-coverWidth: 
-coverHeight: 
+coverWidth:
+coverHeight:
 coverAlt: ''
 coverColors:
   - "#000000"

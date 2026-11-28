@@ -82,15 +82,14 @@
 		}
 	}
 
-
-  &__date,
-  &__reading-time {
-    font-family: var(--text-font-family);
-    font-size: var(--font-size-sm);
-    color: var(--text-color-faded);
-    font-style: italic;
+	&__date,
+	&__reading-time {
+		font-family: var(--text-font-family);
+		font-size: var(--font-size-sm);
+		color: var(--text-color-faded);
+		font-style: italic;
 		margin: 0;
-  }
+	}
 
 	&__category {
 		padding: var(--space-xs) var(--space-sm);
@@ -111,12 +110,12 @@
 		justify-content: start;
 		align-items: start;
 
-    @media (--laptop-viewport) {
+		@media (--laptop-viewport) {
 			display: grid;
 			grid-template-areas: "content content toc";
-      font-size: var(--font-size-md);
+			font-size: var(--font-size-md);
 			grid-gap: var(--space-lg);
-    }
+		}
 
 		@media (--laptop-hd-viewport) {
 			grid-gap: var(--space-xl);

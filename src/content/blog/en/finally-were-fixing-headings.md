@@ -24,8 +24,8 @@ Let’s be honest: anyone who has maintained a design system or built a componen
 of any real size knows this small problem in web development.
 
 We build a beautiful, modular, flexible `<Card>` or `<Modal>`. Everything seems to be
-in the right place. Then comes the accessibility audit, and someone asks: *"Wait, what
-heading level is this title actually using?"*
+in the right place. Then comes the accessibility audit, and someone asks: _"Wait, what
+heading level is this title actually using?"_
 
 Cue the quiet existential dread.
 
@@ -74,13 +74,13 @@ We were left with static `<h1>` through `<h6>` elements while websites and appli
 became increasingly dynamic and harder to represent with a fixed hierarchy.
 
 That history matters because the new solution is **not** the
-[*Document Outline Algorithm*](https://www.tempertemper.net/blog/the-final-nail-in-the-html5-document-outline-coffin)
+[_Document Outline Algorithm_](https://www.tempertemper.net/blog/the-final-nail-in-the-html5-document-outline-coffin)
 returning under another name.
 
 ## An explicit solution in HTML
 
 In Manuel Matuzović's article,
-[*Context-aware headings in HTML*](https://www.matuzo.at/blog/2026/content-aware-headings),
+[_Context-aware headings in HTML_](https://www.matuzo.at/blog/2026/content-aware-headings),
 we can find an excellent introduction to `headingoffset` and `headingreset`. Both new
 attributes are already defined in the
 [HTML Living Standard](https://html.spec.whatwg.org/dev/sections.html#heading-levels-and-offsets).
@@ -128,7 +128,7 @@ six levels represented by `<h1>` through `<h6>` requires care and testing with t
 browsers and technologies used by the product's actual audience.
 
 As Adrian Roselli explains in
-[*headingoffset is Not the Document Outline Algorithm*](https://adrianroselli.com/2026/06/headingoffset-is-not-the-document-outline-algorithm.html),
+[_headingoffset is Not the Document Outline Algorithm_](https://adrianroselli.com/2026/06/headingoffset-is-not-the-document-outline-algorithm.html),
 the browser does not suddenly understand our content. It is still our responsibility
 to decide whether an offset makes sense in each case.
 
@@ -174,26 +174,26 @@ inside it by one.
 import { Heading, Level } from "@jtmdias/react-a11y-tools";
 
 function App() {
-  return (
-    <main>
-      {/* Renders as an <h1> */}
-      <Heading>Dashboard Overview</Heading>
+	return (
+		<main>
+			{/* Renders as an <h1> */}
+			<Heading>Dashboard Overview</Heading>
 
-      <Level>
-        <section>
-          {/* Renders as an <h2> */}
-          <Heading>Analytics Summary</Heading>
+			<Level>
+				<section>
+					{/* Renders as an <h2> */}
+					<Heading>Analytics Summary</Heading>
 
-          <Level>
-            <article>
-              {/* Renders as an <h3> */}
-              <Heading>Monthly Active Users</Heading>
-            </article>
-          </Level>
-        </section>
-      </Level>
-    </main>
-  );
+					<Level>
+						<article>
+							{/* Renders as an <h3> */}
+							<Heading>Monthly Active Users</Heading>
+						</article>
+					</Level>
+				</section>
+			</Level>
+		</main>
+	);
 }
 ```
 
@@ -206,16 +206,16 @@ In a design system, responsibility moves to the component wrapping the content:
 
 ```tsx
 function Card({ title, children }) {
-  return (
-    <article>
-      <Heading>{title}</Heading>
-      {children}
-    </article>
-  );
+	return (
+		<article>
+			<Heading>{title}</Heading>
+			{children}
+		</article>
+	);
 }
 
 function CardGrid({ children }) {
-  return <Level>{children}</Level>;
+	return <Level>{children}</Level>;
 }
 ```
 
@@ -246,7 +246,7 @@ The web is finally beginning to address a problem component authors have worked 
 for years. `headingoffset` and `headingreset` give us explicit control over heading
 depth without trying to infer the author's intent from the shape of the DOM.
 
-They are not the *Document Outline Algorithm*, and they do not remove our responsibility
+They are not the _Document Outline Algorithm_, and they do not remove our responsibility
 to create a coherent hierarchy. Even so, I think they provide a much better foundation
 for reusable content and encapsulated components.
 

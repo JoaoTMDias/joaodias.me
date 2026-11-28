@@ -1,5 +1,5 @@
 {
-	"$schema": "https://biomejs.dev/schemas/2.5.4/schema.json",
+	"$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
 	"vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
 	"files": { "includes": ["**", "!!**/dist"] },
 	"formatter": {
@@ -51,6 +51,10 @@
 		"actions": { "source": { "organizeImports": "on" } }
 	},
 	"overrides": [
+		{
+			"includes": ["src/content/**/*.md"],
+			"formatter": { "enabled": false }
+		},
 		{
 			"includes": ["**/*.svelte", "**/*.astro", "**/*.vue"],
 			"linter": {
