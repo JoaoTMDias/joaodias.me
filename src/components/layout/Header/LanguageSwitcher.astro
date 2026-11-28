@@ -12,6 +12,6 @@ const { locale, href, variant = "desktop" } = Astro.props;
 const t = getMessages(locale);
 const target = locale === "en" ? "pt" : "en";
 ---
-<a class:list={[styles["language-switcher"], styles[`language-switcher--${variant}`]]} href={href} hreflang={target==="pt"?"pt-PT":"en"} lang={target==="pt"?"pt-PT":"en"} aria-label={t.nav.language + ": " + (target === "pt" ? t.nav.portuguese : t.nav.english)}>
+<a class:list={[styles["language-switcher"], styles[`language-switcher--${variant}`]]} href={href} hreflang={target==="pt"?"pt-PT":"en"} lang={target==="pt"?"pt-PT":"en"} aria-label={target === "pt" ? "PT - Português" : "EN - English"}>
   {target==="pt"?"PT":"EN"}
 </a>

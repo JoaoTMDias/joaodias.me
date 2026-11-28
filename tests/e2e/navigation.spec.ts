@@ -80,7 +80,7 @@ test.describe("Responsive Navigation and Theme", () => {
 		await expect(MOBILE_NAV).toBeVisible();
 
 		const languageSwitcher = MOBILE_NAV.getByRole("link", {
-			name: "Language: Português",
+			name: "PT - Português",
 		});
 		await expect(languageSwitcher).toBeVisible();
 		await expect(languageSwitcher).toHaveAttribute("href", "/pt/");
