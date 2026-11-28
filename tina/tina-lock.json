@@ -1,6 +1,6 @@
 {
 	"schema": {
-		"version": { "fullVersion": "3.0.0", "major": "3", "minor": "0", "patch": "0" },
+		"version": { "fullVersion": "4.1.0", "major": "4", "minor": "1", "patch": "0" },
 		"meta": { "flags": ["experimentalData"] },
 		"collections": [
 			{

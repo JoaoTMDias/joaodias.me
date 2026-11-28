@@ -16,3 +16,5 @@ minimumReleaseAgeExclude:
   - '@biomejs/cli-win32-arm64@2.5.10'
   - '@biomejs/cli-win32-x64@2.5.10'
   - markdown-it@14.1.2
+  - autoprefixer@10.7.1
+  - lint-staged@17.6.3
